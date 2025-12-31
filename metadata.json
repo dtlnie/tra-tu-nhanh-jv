@@ -1,0 +1,7 @@
+{
+  "name": "Tra Từ Jrai-Việt Pro",
+  "description": "Ứng dụng tra cứu và học từ vựng tiếng Jrai hiện đại, tích hợp công nghệ AI để phát âm và quản lý dữ liệu thông minh.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
